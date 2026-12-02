@@ -42,11 +42,12 @@ jobs:
       - name: Seed demo data and start the API (two commands from the README)
         run: |
           python seed.py
+          if [ -z "$OPENAI_API_KEY" ]; then export LLM_MODE=mock; fi
           nohup uvicorn app.main:app --port 8000 > server.log 2>&1 &
           for i in $(seq 1 30); do curl -s localhost:8000/health > /dev/null && break; sleep 1; done
       - name: Demo path
         run: |
-          if [ -z "$OPENAI_API_KEY" ]; then echo "No GROQ_API_KEY secret: using LLM_MODE=mock"; fi
+          if [ -z "$OPENAI_API_KEY" ]; then echo "No GROQ_API_KEY secret: AI step runs in LLM_MODE=mock"; fi
           bash scripts/demo.sh
       - uses: actions/upload-artifact@v4
         if: always()
