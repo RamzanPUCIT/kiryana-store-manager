@@ -90,4 +90,3 @@ GitHub Actions ([`.github/workflows/ci.yml`](.github/workflows/ci.yml)) runs the
 - The demo customers are made up. Real customer names and phone numbers stay in the local database only.
 - Change `OWNER_PASSWORD` and `JWT_SECRET` before using this in the shop.
 
-Built with AI assistance (Claude), which this capstone's brief allows ("AI help is allowed and encouraged — but you must understand every line").

@@ -50,4 +50,3 @@ All 7 concepts from the first table are used, so there are no swaps.
 
 `python seed.py`, then `uvicorn app.main:app`. The README has the 5-minute demo path. The 8 automated tests and the CI demo run show it working, including a real AI order.
 
-*Built with AI assistance (Claude), as the capstone brief allows.*
