@@ -1,0 +1,1 @@
+# kiryana-store-manager
